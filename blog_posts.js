@@ -224,6 +224,17 @@ const BLOG_POSTS = [
     minuteRead: 7,
   },
 
+  {
+    id: "we-gave-ai-agency",
+    url: "posts/we-gave-ai-agency.html",
+    title: "As AI Gains Agency, What Happens to Human Judgement?",
+    date: "2026-12-14",
+    displayDate: "December 2026",
+    category: "Human-Centred AI",
+    excerpt: "Three bids, a long weekend and a pump that has to arrive on time. How much control does the buyer have when AI prepares the purchase order?",
+    minuteRead: 4,
+  },
+
   // Add future posts here as new objects, for example:
   // {
   //   id: "my-new-post",

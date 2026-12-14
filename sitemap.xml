@@ -2,11 +2,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://ai-yyc.com/</loc>
-    <lastmod>2026-09-15</lastmod>
+    <lastmod>2026-10-31</lastmod>
   </url>
   <url>
     <loc>https://ai-yyc.com/capstone.html</loc>
-    <lastmod>2026-09-15</lastmod>
+    <lastmod>2026-10-31</lastmod>
   </url>
   <url>
     <loc>https://ai-yyc.com/education.html</loc>
@@ -135,6 +135,10 @@
   <url>
     <loc>https://ai-yyc.com/blog/posts/the-alberta-data-centre-advantage.html</loc>
     <lastmod>2026-09-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ai-yyc.com/blog/posts/we-gave-ai-agency.html</loc>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://ai-yyc.com/blog/posts/why-your-ai-strategy-is-failing.html</loc>
