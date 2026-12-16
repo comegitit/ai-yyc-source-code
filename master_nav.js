@@ -53,6 +53,7 @@ const siteHeader = `
           
         </ul>
       </nav>
+      <a class="header-contact" href="${BASE}index.html#cta">Contact</a>
     </div>
   </header>
 `;
@@ -68,6 +69,7 @@ const siteFooter = `
         <li><a href="${BASE}education.html">Education</a></li>
         <li><a href="${BASE}blog.html">Blog</a></li>
         <li><a href="${BASE}documents/Resume_Roy_Aggarwal_Fall_2026.pdf" target="_blank" rel="noopener noreferrer">Resum&eacute;</a></li>
+        <li><a href="${BASE}index.html#cta">Contact</a></li>
       </ul>
     </nav>
 

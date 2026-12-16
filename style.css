@@ -230,8 +230,46 @@ button:focus-visible {
 /* ========================================= */
 /* NAVIGATION */
 /* ========================================= */
-/* .main-nav needs no positioning: .top-bar-inner is a flex row with
-   justify-content: space-between, which aligns logo left / nav right. */
+.main-nav {
+  margin-left: auto;
+}
+
+.header-contact {
+  margin-left: 38px;
+  padding: 9px 18px;
+  border: 1px solid var(--accent);
+  border-radius: 5px;
+  color: var(--accent);
+  font-size: 1.15em;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.header-contact:hover,
+.header-contact:focus-visible {
+  background: var(--gold);
+  border-color: var(--gold);
+  color: #171717;
+}
+
+#cta {
+  scroll-margin-top: var(--header-height);
+}
+
+@media (769px <= width <= 900px) {
+  .top-bar-inner {
+    padding-inline: 16px;
+  }
+
+  .top-bar-inner .nav-menu {
+    gap: 18px;
+  }
+
+  .header-contact {
+    margin-left: 24px;
+    padding-inline: 12px;
+  }
+}
 
 .nav-menu {
   display: flex;
@@ -714,7 +752,20 @@ footer {
    the whole footer reads in one place. */
 @media (max-width: 768px) {
   .footer-nav ul {
-    gap: 18px;
+    /* Keep the last two links together when five won't fit on one line. */
+    display: block;
+    padding-inline: 8px;
+    text-wrap: balance;
+  }
+
+  .footer-nav li {
+    display: inline-block;
+    margin-inline: 7px;
+  }
+
+  .footer-nav a {
+    display: inline-block;
+    padding-block: 4px;
   }
 
   .footer-bottom {
@@ -1166,10 +1217,23 @@ figure.testimonial figcaption cite {
   }
 
   .top-bar-inner {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 6px;
+    display: grid;
+    grid-template-columns: auto auto;
+    justify-content: start;
+    row-gap: 6px;
     padding: 9px 20px;
+  }
+
+  .header-contact {
+    grid-area: 1 / 2;
+    justify-self: end;
+    margin-left: 0;
+    padding: 3px 8px;
+    border-color: var(--accent-light);
+    border-radius: 3px;
+    font-size: 13px;
+    font-weight: 700;
+    font-style: italic;
   }
 
   .site-logo {
@@ -1177,6 +1241,7 @@ figure.testimonial figcaption cite {
   }
 
   .logo-link {
+    justify-self: start;
     gap: 3px;
   }
 
@@ -1189,6 +1254,7 @@ figure.testimonial figcaption cite {
   }
 
   .main-nav {
+    grid-column: 1 / -1;
     width: 100%;
   }
 
